@@ -13,8 +13,10 @@ This software allows you to customize download settings to meet your specific ne
 * Fast and efficient downloading
 MapsInMyFolder is designed to download maps quickly and efficiently. It can also download maps in very high resolution, making it an essential tool for mapping professionals and enthusiasts.
 
+## What Problem Does MapsInMyFolder Solve?
+//
 
-## How it works ?
+## How it works?
 
 The basic principle of a tiled map provider system is to cut a geographic map into small, standardized square tiles. These tiles are pre-computed and stored on servers for later use. When you view a map on an app or website, the system asks for the necessary tiles for the region currently visible on the screen. Here is a more detailed explanation:
 
